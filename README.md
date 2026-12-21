@@ -4,9 +4,9 @@ it is demo web-based project designed to detect harmful gases and monitor gas le
 
 # Project Screenshots
 
-![Dashboard](Screenshots/Dashboard.png)
-![Gas Leakage Alert](Screenshots/Gas%20leakage%20alert.png)
-![Gas Level Monitoring](Screenshots/Gas%20Level%20Monitoring.png)
-![Login Page](Screenshots/login%20page.png)
-![Sensor Connection](Screenshots/Steps%20to%20attach%20Sensors%20%26%20Ardunio.png)
-![Supported Gas Types](Screenshots/Types%20of%20gases%20supports.png)
+![Dashboard](screenshots/Dashboard.png)
+![Gas Leakage Alert](screenshots/Gas%20leakage%20alert.png)
+![Gas Level Monitoring](screenshots/Gas%20Level%20Monitoring.png)
+![Login Page](screenshots/login%20page.png)
+![Sensor Connection](screenshots/Steps%20to%20attach%20Sensors%20%26%20Ardunio.png)
+![Supported Gas Types](screenshots/Types%20of%20gases%20supports.png)
