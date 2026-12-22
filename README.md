@@ -10,3 +10,13 @@ it is demo web-based project designed to detect harmful gases and monitor gas le
 ![Login Page](screenshots/login%20page.png)
 ![Sensor Connection](screenshots/Steps%20to%20attach%20Sensors%20%26%20Ardunio.png)
 ![Supported Gas Types](screenshots/Types%20of%20gases%20supports.png)
+
+ # Key Technologies
+
+- HTML5 – Website structure
+- CSS3 – Styling and responsive design
+- JavaScript – Interactive functionality
+- React.js – Dynamic user interface
+- Supabase – Backend, database and authentication
+- Arduino / Microcontroller – Gas monitoring integration (By connection Manually)
+- Git & GitHub – Version control
