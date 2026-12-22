@@ -1,4 +1,4 @@
-# Gas_detection_monitor_Project
+# About Project
 
 Short intro of my_project: 
 
