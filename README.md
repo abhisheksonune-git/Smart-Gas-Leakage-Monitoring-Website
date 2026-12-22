@@ -22,3 +22,11 @@ it is demo web-based project designed to detect harmful gases and monitor gas le
 - Supabase – Backend, database and authentication
 - Arduino / Microcontroller – Gas monitoring integration (By connection Manually)
 - Git & GitHub – Version control
+  
+# Main Focus
+- Real-time gas leakage detection and monitoring.
+- Early detection of harmful gas levels.
+- Instant alerts and notifications for potential gas leaks.
+- Live gas level monitoring through a web dashboard.
+- User-friendly and responsive interface.
+- Improving safety through smart monitoring technology.
