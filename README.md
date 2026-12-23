@@ -1,4 +1,6 @@
-# Live Website: (https://abhisheksonune-git.github.io/Smart-Gas-Leakage-Monitoring-Website/)
+## 🚀 Live Website
+
+[View Live Website](https://abhisheksonune-git.github.io/Smart-Gas-Leakage-Monitoring-Website/)
 
 # About Project
 
