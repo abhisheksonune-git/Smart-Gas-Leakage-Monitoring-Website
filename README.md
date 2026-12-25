@@ -26,7 +26,7 @@ It helps identify gas leaks, display gas readings, and provide alerts when gas l
 - JavaScript – Interactive functionality
 - React.js – Dynamic user interface
 - Supabase – Backend, database and authentication
-- Arduino / Microcontroller – Gas monitoring integration (By connection Manually)
+- Arduino / Microcontroller – Gas monitoring integration (By Manually Connecting)
 - Git & GitHub – Version control
   
 # Main Focus
