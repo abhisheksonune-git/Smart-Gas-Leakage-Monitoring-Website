@@ -6,8 +6,6 @@
 
 Short intro of my_project: 
 
-it is demo web-based project designed to detect harmful gases and monitor gas levels in real time using sensors and a microcontroller. 
-
 An IoT-inspired Smart Gas Leakage Monitoring System featuring a software-based monitoring dashboard, gas leakage status visualization, and alert simulation.
 
 Designed to demonstrate the software component of a hardware-integrated gas monitoring concept.
